@@ -1,0 +1,4 @@
+[general]
+auto-copy = true
+copy-command = "wl-copy"
+actions-on-escape = ["save-to-clipboard", "exit"]
