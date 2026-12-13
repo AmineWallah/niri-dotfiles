@@ -1,0 +1,15 @@
+schema_version = 1
+
+[browser]
+chooser_directories_first = true
+chooser_hidden_last = false
+chooser_sort_by = "modified"
+chooser_sort_descending = true
+directories_first = true
+group_by = "none"
+hidden_last = false
+preview_width = 525
+show_hidden = true
+show_preview = false
+sort_by = "modified"
+sort_descending = true
